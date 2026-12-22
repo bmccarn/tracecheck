@@ -23,14 +23,14 @@
     "node": "^22.18.0 || >=24.11.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.0.0",
-    "@types/node": "22.20.4",
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "22.20.8",
     "esbuild": "0.28.2",
-    "tsx": "4.23.13",
-    "typescript": "7.0.2",
-    "@babel/parser": "8.0.6",
-    "@modelcontextprotocol/server": "2.0.0",
-    "zod": "4.6.5"
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "@babel/parser": "8.1.9",
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
   },
   "files": [
     "dist/plugin.mjs",
